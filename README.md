@@ -1,8 +1,8 @@
 <div align="center">
 
-  <img src="assets/icon/iconaboutapp.png" width="140" height="140" alt="NIMIYO Downloader Logo" />
+  <img src="assets/icon/iconaboutapp.png" width="175" height="175" alt="NimiyoDL Logo" />
 
-  <h1>🐥 NIMIYO Downloader</h1>
+  <h1>🎵 NimiyoDL 🐥</h1>
 
   <p align="center">
     <a href="README.md">
