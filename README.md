@@ -1,8 +1,12 @@
 <div align="center">
 
-  <img src="assets/icon/iconaboutapp.png" width="175" height="175" alt="NimiyoDL Logo" />
+  <img src="assets/icon/iconaboutapp.png" width="185" height="185" alt="NimiyoDL Logo" />
 
-  <h1>🎵 NimiyoDL 🐥</h1>
+  <h1>
+    <img src="assets/icon/music_icon.png" width="34" height="34" alt="Music" align="absmiddle" />
+    &nbsp;NimiyoDL&nbsp;
+    <img src="assets/icon/duck_icon.png" width="36" height="36" alt="Duck" align="absmiddle" />
+  </h1>
 
   <p align="center">
     <a href="README.md">
