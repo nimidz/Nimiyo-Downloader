@@ -62,6 +62,9 @@
 > [!CAUTION]
 > **Tidak Ada di Google Play:** APK resmi hanya dibagikan melalui [**GitHub Releases**](https://github.com/nimidz/Nimiyo-Downloader/releases/latest).
 
+> [!NOTE]
+> **Kenapa Source Code NIMIYO YTDLP Tidak Dipublikasikan & Jaminan Keamanan:** Source code versi **NIMIYO YTDLP** sengaja disimpan privat agar filter keamanan konten bawaan (`NimiyoContentGuard`) tidak dihapus atau disalahgunakan oleh pihak ketiga. Source code **NimiyoLite** tetap terbuka, dan kedua APK resmi di GitHub Releases **100% aman** — bebas iklan, bebas pelacak/telemetri, serta seluruh unduhan, riwayat, dan cookie tersimpan sepenuhnya secara lokal di perangkat Anda.
+
 ---
 
 ## ⚖️ Perbedaan Edisi: NIMIYO vs NimiyoLite

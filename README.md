@@ -62,6 +62,9 @@
 > [!CAUTION]
 > **Not on Google Play:** Official APKs are only distributed via [**GitHub Releases**](https://github.com/nimidz/Nimiyo-Downloader/releases/latest).
 
+> [!NOTE]
+> **Why NIMIYO YTDLP Source Is Private & User Safety:** The **NIMIYO YTDLP** source code is kept private to prevent third parties from removing built-in content safety filters (`NimiyoContentGuard`) and misusing the `yt-dlp` engine. **NimiyoLite** remains open-source, and both official signed APKs are **100% safe** — zero ads, zero tracking/telemetry, and all downloads, history, and cookies stay strictly inside your device.
+
 ---
 
 ## ⚖️ Edition Differences: NIMIYO vs NimiyoLite
