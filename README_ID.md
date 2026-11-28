@@ -1,12 +1,9 @@
 <div align="center">
 
-  <img src="assets/icon/iconaboutapp.png" width="185" height="185" alt="NimiyoDL Logo" />
-
-  <h1>
-    <img src="assets/icon/music_icon.png" width="34" height="34" alt="Music" align="absmiddle" />
-    &nbsp;NimiyoDL&nbsp;
-    <img src="assets/icon/duck_chibi.png" width="36" height="36" alt="Duck" align="absmiddle" />
-  </h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icon/nimiyodl_header_dark.png" />
+    <img src="assets/icon/nimiyodl_header_light.png" width="340" alt="NimiyoDL" />
+  </picture>
 
   <p align="center">
     <a href="README.md">
