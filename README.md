@@ -1,35 +1,57 @@
 <div align="center">
 
-  <img src="assets/icon_untukdi_aboutthisapp.webp" alt="NIMIYO Downloader Icon" width="115" style="border-radius: 26px; box-shadow: 0 8px 24px rgba(0,0,0,0.25);" />
+  <img src="assets/icon/iconaboutapp.png" width="140" height="140" alt="NIMIYO Downloader Logo" />
 
-  # 🐥 NIMIYO Downloader (Lite)
-
-  **A Premium, Ultra-Fast & Lightweight Universal Media Downloader for Android**
-
-  [![Release](https://img.shields.io/badge/Release-v2.4.0--Lite-00C48C.svg?style=for-the-badge&logo=android&logoColor=white)](https://github.com/nimidz/Nimiyo-Downloader/releases)
-  [![Total Downloads](https://img.shields.io/github/downloads/nimidz/Nimiyo-Downloader/total?style=for-the-badge&logo=github&color=3b82f6&label=Downloads)](https://github.com/nimidz/Nimiyo-Downloader/releases)
-  [![Stars](https://img.shields.io/github/stars/nimidz/Nimiyo-Downloader?style=for-the-badge&logo=apachespark&color=f59e0b&label=Stars)](https://github.com/nimidz/Nimiyo-Downloader/stargazers)
-  [![License](https://img.shields.io/badge/License-GPL--3.0-black.svg?style=for-the-badge)](LICENSE)
-  [![Platform](https://img.shields.io/badge/Platform-Android%208.0+-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white)](https://github.com/nimidz/Nimiyo-Downloader)
-  [![Size](https://img.shields.io/badge/App%20Size-±3.0%20MB-8b5cf6.svg?style=for-the-badge&logo=files)](https://github.com/nimidz/Nimiyo-Downloader/releases/latest)
-  [![Design](https://img.shields.io/badge/Design-Neobrutalism_%26_SoftUI-FFE500.svg?style=for-the-badge&logoColor=black)](https://github.com/nimidz/Nimiyo-Downloader)
-  [![Trakteer](https://img.shields.io/badge/Support-Trakteer-be1e2d.svg?style=for-the-badge&logo=ko-fi&logoColor=white)](https://trakteer.id/nimidz)
-
-  <br/>
+  <h1>🐥 NIMIYO Downloader</h1>
 
   <p align="center">
-    <b>Download videos, music, high-res photos, and audio tracks effortlessly from 16+ platforms without ads, popups, or limits.</b>
+    <a href="README.md">
+      <img src="https://img.shields.io/badge/🇺🇸%20English-6366f1?style=for-the-badge&labelColor=1e1e2e" alt="English" />
+    </a>
+    <a href="README_ID.md">
+      <img src="https://img.shields.io/badge/🇮🇩%20Indonesia-00C48C?style=for-the-badge&labelColor=1e1e2e" alt="Indonesia" />
+    </a>
   </p>
 
   <p align="center">
-    <a href="https://github.com/nimidz/Nimiyo-Downloader/releases/download/v2.4.0/Nimiyo.v2.4.0.apk">
-      <img src="https://img.shields.io/badge/Direct_Download_APK-⬇️_v2.4.0-00C48C?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+    <strong>Universal Native Android Media Downloader, Music Player &amp; Dual-Engine Lyrics Suite.</strong>
+    <br />
+    <em>Rebuilt from the ground up in 100% Native Kotlin &amp; Jetpack Compose.</em>
+  </p>
+
+  <p align="center">
+    <a href="#-two-editions-nimiyo-vs-nimiyolite"><b>Editions</b></a> •
+    <a href="#-features"><b>Features</b></a> •
+    <a href="#-screenshots"><b>Screenshots</b></a> •
+    <a href="#-supported-platforms"><b>Platforms</b></a> •
+    <a href="#-lyrics--music-player"><b>Lyrics &amp; DSP</b></a> •
+    <a href="#-building-from-source"><b>Build</b></a> •
+    <a href="#-open-source--acknowledgements"><b>Credits</b></a> •
+    <a href="#-legal-disclaimer--app-rules"><b>Legal</b></a>
+  </p>
+
+  <div align="center">
+    <img src="https://img.shields.io/badge/Version-v3.0.0-6366f1?style=for-the-badge&logo=android&logoColor=white&labelColor=1e1e2e" alt="Version v3.0.0" />
+    <img src="https://img.shields.io/github/downloads/nimidz/Nimiyo-Downloader/total?style=for-the-badge&color=00C48C&labelColor=1e1e2e&logo=github&label=Downloads" alt="Downloads" />
+    <img src="https://img.shields.io/github/stars/nimidz/Nimiyo-Downloader?style=for-the-badge&color=f59e0b&labelColor=1e1e2e&logo=apachespark&label=Stars" alt="Stars" />
+    <img src="https://img.shields.io/badge/License-GPL--3.0-ef4444?style=for-the-badge&labelColor=1e1e2e" alt="License GPL-3.0" />
+    <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=1e1e2e" alt="Android 8.0+" />
+    <img src="https://img.shields.io/badge/Languages-12_Countries-0ea5e9?style=for-the-badge&logo=googletranslate&logoColor=white&labelColor=1e1e2e" alt="12 Languages" />
+    <a href="https://trakteer.id/nimidz"><img src="https://img.shields.io/badge/Support-Trakteer_☕-be1e2d?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=1e1e2e" alt="Support on Trakteer" /></a>
+  </div>
+
+  <p align="center">
+    <img src="https://img.shields.io/badge/🇺🇸_EN_|_🇮🇩_ID_|_🇨🇳_ZH_|_🇯🇵_JA_|_🇸🇦_AR_|_🇻🇳_VI_|_🇹🇭_TH_|_🇰🇷_KO_|_🇪🇸_ES_|_🇧🇷_PT_|_🇲🇾_MS_|_🇮🇳_HI-1e1e2e?style=flat-square" alt="Supported App Languages" />
+  </p>
+
+  <br />
+
+  <p align="center">
+    <a href="https://github.com/nimidz/Nimiyo-Downloader/releases/latest">
+      <img src="https://img.shields.io/badge/Download_NIMIYO_(yt--dlp_Native)-⬇️_~63_MB-4f46e5?style=for-the-badge&logo=android&logoColor=white" alt="Download Nimiyo Native" />
     </a>
     <a href="https://github.com/nimidz/Nimiyo-Downloader/releases/latest">
-      <img src="https://img.shields.io/badge/GitHub_Releases-🚀-3b82f6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
-    </a>
-    <a href="https://trakteer.id/nimidz">
-      <img src="https://img.shields.io/badge/Dukung_Saya-Trakteer_☕-be1e2d?style=for-the-badge" alt="Support on Trakteer" />
+      <img src="https://img.shields.io/badge/Download_NimiyoLite_(Scraper)-⚡_~3.5_MB-059669?style=for-the-badge&logo=android&logoColor=white" alt="Download NimiyoLite" />
     </a>
   </p>
 
@@ -37,217 +59,171 @@
 
 ---
 
-## 📱 App Screenshots & Interactive Showcase
+> [!CAUTION]
+> **Not on Google Play:** Official APKs are only distributed via [**GitHub Releases**](https://github.com/nimidz/Nimiyo-Downloader/releases/latest).
 
-<div align="center">
+---
 
-| 1. Home / Analyzer | 2. Media Player & Tabs | 3. History & Storage |
-| :---: | :---: | :---: |
-| <img src="assets/screenshots/screenshot_01_home.jpg" width="220" alt="1. Home Screen" /> | <img src="assets/screenshots/screenshot_02_player.jpg" width="220" alt="2. Player Page" /> | <img src="assets/screenshots/screenshot_03_history.jpg" width="220" alt="3. History Page" /> |
+## ⚖️ Edition Differences: NIMIYO vs NimiyoLite
 
-| 4. Settings & UI/UX | 5. Quick Save Floating Panel | 6. Player: TTML Word-by-Word Lyrics |
-| :---: | :---: | :---: |
-| <img src="assets/screenshots/screenshot_04_settings.jpg" width="220" alt="4. Settings Page" /> | <img src="assets/screenshots/screenshot_05_quicksave.jpg" width="220" alt="5. Quick Download Page" /> | <a href="assets/videos/newLyrics_.mp4" title="Click to view full MP4 video"><img src="assets/videos/newLyrics_.webp" width="220" alt="6. Player TTML Word-by-Word Lyrics" style="border-radius: 12px; box-shadow: 0 4px 14px rgba(0,0,0,0.3);" /></a> |
+<div id="-two-editions-nimiyo-vs-nimiyolite">
 
-| 7. Player: Classic LRC Synced Lyrics | 8. Multi-Select Song Manager | 9. Custom Playlists |
-| :---: | :---: | :---: |
-| <a href="assets/videos/oldLyrics.mp4" title="Click to view full MP4 video"><img src="assets/videos/oldLyrics.webp" width="220" alt="7. Player Classic LRC Synced Lyrics" style="border-radius: 12px; box-shadow: 0 4px 14px rgba(0,0,0,0.3);" /></a> | <img src="assets/screenshots/screenshot_08_multiselect.jpg" width="220" alt="8. Multi-Select Songs" /> | <img src="assets/screenshots/screenshot_09_playlist.jpg" width="220" alt="9. Playlist Page" /> |
+*Both editions share the same DSP Music Player, MixTools FX, TTML/LRC Lyrics, Video Player, Image Viewer, and 12-language UI. Only the differences are listed below:*
 
-| 10. Built-in HD Video Player |
-| :---: |
-| <img src="assets/screenshots/screenshot_10_videoplayer.jpg" width="280" alt="10. Video Player" /> |
+| Difference | 🚀 **NIMIYO** (`com.nimiyo.dl`) | ⚡ **NimiyoLite** (`com.nimiyo.dllite`) |
+| :--- | :--- | :--- |
+| **Core Engine** | Built-in **`yt-dlp`** + **`FFmpeg`** + **`aria2c`** | Pure Kotlin **Scraper Engine** (`scrapr` by `@coflyn`) |
+| **APK Size** | ~60 MB (`arm64-v8a`) | **~3.7 MB** (Universal) |
+| **Supported Platforms** | **1,000+ websites** + local photo scrapers | **16 curated platforms** with multi-server fallback |
+| **QuickSave** | **Direct / Analyze** toggle, custom format preset | **Analyze** overlay with live **Server Switcher** & auto-close toggle |
+| **Advanced Tools** | Subtitles, SponsorBlock, Split Chapters, MKV/MP4, Custom CLI Args | Default server selector & lightweight local `Mp4Muxer` |
+| **Private Content** | Built-in **WebView Cookie Vault** (`cookies.txt`) | Cookie-free public scraping |
+| **Best For** | Power users, 4K/60fps, subtitles, 1000+ sites, private links | Low-storage devices, fast lightweight social downloads |
 
 </div>
 
 ---
 
-## 🎤 Dual-Engine Lyrics Showcase (TTML vs LRC)
+## 📸 Screenshots
 
-Experience synchronized singing with our dual-engine lyrics player. Seamlessly toggle between classic line-by-line synced LRC and dynamic syllable-by-syllable TTML lyrics at any time.
+<div align="center" id="-screenshots">
 
-<div align="center">
+### 🚀 NIMIYO (`yt-dlp` Native Edition)
 
-| 🎵 Classic Synced Lyrics (LRC Mode) | ✨ Word-by-Word Dynamic Lyrics (TTML Mode) |
-| :---: | :---: |
-| <a href="assets/videos/oldLyrics.mp4" title="Click to view full MP4 video"><img src="assets/videos/oldLyrics.webp" width="270" alt="Classic LRC Synced Lyrics" style="border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.35);" /></a> | <a href="assets/videos/newLyrics_.mp4" title="Click to view full MP4 video"><img src="assets/videos/newLyrics_.webp" width="270" alt="Word-by-Word Dynamic Lyrics" style="border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.35);" /></a> |
-| *Precision line-by-line scrolling & center alignment*<br/><sub>▶️ <i>(Klik media untuk melihat video MP4 penuh)</i></sub> | *Real-time syllable highlighting & smooth back-vocal animations*<br/><sub>▶️ <i>(Klik media untuk melihat video MP4 penuh)</i></sub> |
+<img src="assets/screenshots/nimiyo-ytdlp/nimiyodl_navhome.jpg" alt="Nimiyo Home" width="30%" />
+<img src="assets/screenshots/nimiyo-ytdlp/nimiyodlversion_screenshot%20(4).jpg" alt="Nimiyo Direct Mode" width="30%" />
+<img src="assets/screenshots/nimiyo-ytdlp/nimiyo%20quicksave_versiondl%20(1).jpg" alt="QuickSave Analyze Mode" width="30%" />
+<img src="assets/screenshots/nimiyo-ytdlp/nimiyo%20quicksave_versiondl%20(2).jpg" alt="QuickSave Direct Mode" width="30%" />
+<img src="assets/screenshots/nimiyo-ytdlp/nimiyodl_navsetting.jpg" alt="Nimiyo Settings" width="30%" />
+<img src="assets/screenshots/nimiyo-ytdlp/nimiyodlversion_screenshot%20(3).jpg" alt="Engine Download Settings" width="30%" />
+<img src="assets/screenshots/nimiyo-ytdlp/nimiyodlversion_screenshot%20(2).jpg" alt="Subtitles SponsorBlock Custom Args" width="30%" />
+<img src="assets/screenshots/nimiyo-ytdlp/nimiyodlversion_screenshot%20(1).jpg" alt="Cookie Vault Settings" width="30%" />
+
+---
+
+### ⚡ NimiyoLite (Scraper Edition)
+
+<img src="assets/screenshots/nimiyo-lite/nimiyolite_navhome.jpg" alt="NimiyoLite Home" width="30%" />
+<img src="assets/screenshots/nimiyo-lite/nimiyoquicksave_versionlite.jpg" alt="NimiyoLite QuickSave" width="30%" />
+<img src="assets/screenshots/nimiyo-lite/nimiyolite_navsetting.jpg" alt="NimiyoLite Settings" width="30%" />
+<img src="assets/screenshots/nimiyo-lite/serverdefault_versilite.jpg" alt="Default Server per Platform" width="30%" />
+
+---
+
+### 🎵 Music Player, Dual-Engine Lyrics & History (Both Editions)
+
+<img src="assets/screenshots/shared/navmusic_lite&dl.jpg" alt="Music Library" width="30%" />
+<img src="assets/screenshots/shared/music_allscreenshot_versionlite&dl%20(6).jpg" alt="Now Playing Cover" width="30%" />
+<img src="assets/screenshots/shared/music_allscreenshot_versionlite&dl%20(3).jpg" alt="TTML Dynamic Lyrics" width="30%" />
+<img src="assets/screenshots/shared/music_allscreenshot_versionlite&dl%20(4).jpg" alt="Classic Synced LRC Lyrics" width="30%" />
+<img src="assets/screenshots/shared/music_allscreenshot_versionlite&dl%20(2).jpg" alt="Lyrics Source Picker" width="30%" />
+<img src="assets/screenshots/shared/music_allscreenshot_versionlite&dl%20(5).jpg" alt="MixTools FX" width="30%" />
+<img src="assets/screenshots/shared/music_allscreenshot_versionlite&dl%20(1).jpg" alt="Custom Playlists" width="30%" />
+<img src="assets/screenshots/shared/menggantikan_no7_dan_8%20(1).jpg" alt="Music Settings Playback &amp; Audio" width="30%" />
+<img src="assets/screenshots/shared/menggantikan_no7_dan_8%20(2).jpg" alt="Playlist Button in Pill Tabs Setting" width="30%" />
+<img src="assets/screenshots/shared/menggantikan_no7_dan_8%20(3).jpg" alt="Player Styling &amp; Custom Lyrics Backdrop" width="30%" />
+<img src="assets/screenshots/shared/menggantikan_no7_dan_8%20(4).jpg" alt="Player Styling Lyrics &amp; Font Options" width="30%" />
+<img src="assets/screenshots/shared/Screenshot_2026-11-26-01-08-59-386_com.nimiyo.dllite.jpg" alt="Custom Media Lyrics Backdrop Live" width="30%" />
+<img src="assets/screenshots/shared/navhistory_lite&dl.jpg" alt="Download History" width="30%" />
 
 </div>
 
 ---
 
-## 🎼 Multi-Provider Lyrics Architecture
+## ✨ Highlights
 
-NIMIYO incorporates an intelligent multi-provider lyrics engine designed to ensure you never miss lyrics, supporting both syllable-synced TTML and timestamped LRC formats:
+<div align="center" id="-features">
 
-### 1. 🎤 Word-by-Word TTML Lyrics Providers (Karaoke & Syllable Timing)
-- **BetterLyrics API (`api.betterlyrics.org`)**:
-  - High-precision cloud provider delivering Apple Music & Spotify TTML word-by-word synchronized lyrics data in XML/TTML format.
-- **Boidu Lyrics API (`lyrics-api.boidu.dev`)**:
-  - Dedicated fast-response endpoint providing syllable-level timing timestamps and rich background vocal metadata (`ttm:role="lyric:background"`).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="left">
+        <h3>📥 Downloading &amp; QuickSave</h3>
+        <ul>
+          <li><b>Analyze &amp; Direct Modes:</b> Pick exact streams or one-tap preset downloads.</li>
+          <li><b>Nimiyo QuickSave:</b> Floating share sheet for instant downloads from any app.</li>
+          <li><b>Photo Carousels:</b> Full-res galleries from TikTok, IG, Pixiv, Threads, RedNote, and Pinterest.</li>
+          <li><b>Spotify &amp; Apple Music:</b> Official audio matching with ID3 &amp; cover-art tagging.</li>
+        </ul>
+      </div>
+    </td>
+    <td width="50%" valign="top">
+      <div align="left">
+        <h3>🎵 Music Player &amp; DSP</h3>
+        <ul>
+          <li><b>Offline Library:</b> Tabs for NIMIYO, Songs, Artists, Albums, and Custom Playlists.</li>
+          <li><b>Player Styling:</b> Custom Media backdrop (Image/GIF/WebP/Video with Zoom, Blur &amp; Fade) and custom <code>.ttf</code>/<code>.otf</code> fonts.</li>
+          <li><b>MixTools FX:</b> Speed/Pitch (60%–140%), 2D Reverb XY Pad + Echo, Gain Boost (+9 dB), Mono Audio.</li>
+          <li><b>Smart Guards:</b> Headset/Bluetooth/Call controls, Low Battery Auto-Stop, Gradual Sleep Timer.</li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="left" id="-lyrics--music-player">
+        <h3>🎤 Dual-Engine Lyrics (TTML &amp; LRC)</h3>
+        <ul>
+          <li><b>TTML &amp; LRC:</b> Per-character/word sweep, duet alignment, backing vocals, and translations.</li>
+          <li><b>Multi-Provider:</b> KuGou Studio, LRCLIB, Boidu TTML, BetterLyrics TTML, Paxsenix Apple TTML.</li>
+          <li><b>Built-in Tools:</b> Adjustable size, Tap-to-Seek, and <code>.lrc</code>/<code>.ttml</code> Editor, Importer &amp; Exporter.</li>
+        </ul>
+      </div>
+    </td>
+    <td width="50%" valign="top">
+      <div align="left">
+        <h3>🎨 UI, Storage &amp; Viewers</h3>
+        <ul>
+          <li><b>3 UI Styles:</b> Material 3, Soft UI, and Neobrutalism + Dark/Light/Dynamic colors.</li>
+          <li><b>12 Languages &amp; SAF:</b> Custom folders per media type (Video, Audio, Images, SD Card).</li>
+          <li><b>Built-in Viewers:</b> ExoPlayer video player, pinch-to-zoom image viewer, and content guard.</li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+</table>
 
-### 2. 📝 Line-by-Line LRC Synced Lyrics Providers (Studio & Community)
-- **KuGou Music Studio API (`kugou.com`)**:
-  - High-precision studio-synced lyrics database with candidate matching by duration and song hash, offering unmatched accuracy for Asian, anime, and international releases.
-- **LRCLIB (`lrclib.net`)**:
-  - Open-source global community lyrics repository providing millisecond-accurate synchronized LRC timestamps across international tracks.
-- **Smart Hierarchical Fallback**:
-  - Automatic intelligent search order: **KuGou Studio → LRCLIB → Boidu → BetterLyrics** with fallback to plain lyrics if synced timestamps are unavailable.
-
-### 3. 📂 Local & Offline Lyrics Engine
-- **Local Storage Auto-Detector (`.lrc`)**:
-  - Automatically detects and pairs local `.lrc` files placed alongside your downloaded audio tracks or inside `Download/Nimiyo/LyricsYO/`.
-- **In-App Interactive Lyrics Editor**:
-  - Built-in visual editor for manual timestamp adjustments, line-by-line timecode fine-tuning, and direct local `.lrc` file exporting.
-- **Offline Persistent Caching**:
-  - Automatically caches fetched lyrics in `localStorage` and `LyricsYO/` so previously played songs always have instant lyrics without internet access.
-
----
-
-## ✨ Key Features
-
-- ⚡ **All-In-One Universal Downloader**: Support for videos, audio tracks, covers, slideshows, and photo carousels from 16+ major platforms.
-- 🎤 **Word-by-Word Lyrics (Karaoke TTML Engine)**: Syllable-by-syllable dynamic text highlighting, fluid Spotlight onboarding guide, smooth back-vocal animations, and instant LRC/TTML mode toggle.
-- 🎼 **Smart Hierarchical Lyrics Engine**: Automated lyrics resolution across KuGou, LRCLIB, Boidu, and BetterLyrics with interactive tap-to-seek, built-in manual lyrics editor, local `.lrc` import/export, and offline cache at `Nimiyo/LyricsYO/`.
-- 🎛️ **MixTools Audio Studio**: Real-time playback speed control (**Speed FX**) for Slowed & Speed Up listening, paired with an interactive 2D XY Soundstage Pad for **Spatial Reverb FX**.
-- 🎨 **Dynamic Accent Color & UI Aesthetics**: Automatic vibrant color extraction from active album art synchronized across the entire player UI, background radial glow, and controls. Choose between distinctive Neobrutalism or sleek Soft UI themes.
-- 🎵 **Built-In Music Player**: Offline audio playback from `Download/Nimiyo/AudioYo/`, custom playlist creation, interactive artist/album explorer, and lightweight native Android media session notifications.
-- 📲 **Quick Save Share Sheet**: Share links from any app (TikTok, YouTube, Instagram, Shopee, SoundCloud) directly into NIMIYO's floating bottom sheet without leaving your current app.
-- 🎬 **Integrated Video & Photo Viewer**: Smooth in-app playback for history items with full-screen, looping, and native sharing.
-- 🗂️ **Organized Media Storage**:
-  - 🎬 `Download/Nimiyo/VideoYo/`
-  - 🎵 `Download/Nimiyo/AudioYo/`
-  - 📝 `Download/Nimiyo/LyricsYO/`
-  - 🖼️ `Download/Nimiyo/ImageYo/`
-- 📁 **Direct Folder Opener**: One-tap direct folder navigation into Xiaomi File Explorer, Samsung My Files, Google Files, and ZArchiver.
-- 🔄 **Smart Concurrent Downloads & Auto-Retry**: Download up to 5 items simultaneously in parallel with smart automatic retries on connection hiccups.
-- 🔄 **Easy Update Checker**: Check for updates directly inside the app and open the official GitHub Releases page with one tap, without requiring intrusive system install permissions.
-- 🌍 **Multilingual Localization**: Complete native language parity for **English**, **Bahasa Indonesia**, **简体中文**, and **日本語**.
-- 🛡️ **Community Guidelines & Rules**: Built-in Terms of Use modal prohibiting harmful, violent, and NSFW content.
-- 🔒 **Privacy First**: Built-in Incognito Mode, zero tracking, and strictly local history management.
+</div>
 
 ---
 
 ## 🌐 Supported Platforms
 
-| Platform | Video | Audio / MP3 | Photos / Album | Status |
-| :--- | :---: | :---: | :---: | :---: |
-| **YouTube** | ✅ | ✅ | ❌ | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **TikTok** | ✅ (No Watermark) | ✅ | ✅ (Slideshow) | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Instagram** | ✅ (Reels/Stories) | ✅ | ✅ (Carousels) | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **SoundCloud** | ❌ | ✅ (HQ MP3 / Stream) | ✅ (Cover Art) | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Shopee** | ✅ (HD Video) | ❌ | ✅ (Product Media) | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Spotify** | ❌ | ✅ (320kbps MP3) | ✅ (Cover Art) | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Apple Music** | ❌ | ✅ (HQ M4A/MP3) | ✅ (Cover Art) | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Twitter / X** | ✅ (HD) | ❌ | ✅ | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Facebook** | ✅ (Reels/Watch) | ✅ | ✅ | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Threads** | ✅ | ❌ | ✅ | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Pinterest** | ✅ | ❌ | ✅ (High-Res) | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Bilibili** | ✅ | ✅ | ❌ | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Douyin** | ✅ (No Watermark) | ✅ | ✅ | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Bandcamp** | ❌ | ✅ (Lossless/MP3) | ✅ | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **Pixiv** | ❌ | ❌ | ✅ (Full Size) | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
-| **RedNote (小红书)** | ✅ | ❌ | ✅ (HD Images) | ![Active](https://img.shields.io/badge/Online-brightgreen?style=flat-square) |
+<div id="-supported-platforms">
 
----
+- **16 Core Platforms:** YouTube & Shorts, TikTok, Instagram, Spotify, Apple Music, SoundCloud, X/Twitter, Facebook, Pinterest, Threads, Pixiv, RedNote, Douyin, Bilibili, Bandcamp, Shopee Video.
+- **1,000+ Additional Sites (NIMIYO YTDLP):** Twitch, Vimeo, Reddit, Dailymotion, Niconico, VK, Kick, Rumble, etc. via `yt-dlp`.
 
-## 🛠️ Repository Structure
-
-```
-Nimiyo-Downloader/
-├── assets/                   # Media Assets & Showcase Media
-│   ├── icon_untukdi_aboutthisapp.webp
-│   ├── nimiyo_icon.webp
-│   ├── videos/               # Feature Demonstration Videos
-│   │   ├── newLyrics_.mp4    # Word-by-Word TTML Lyrics Demo
-│   │   └── oldLyrics.mp4     # Classic LRC Synced Lyrics Demo
-│   └── screenshots/          # High-Res Application Screenshots
-│       ├── screenshot_01_home.jpg
-│       ├── screenshot_02_player.jpg
-│       ├── screenshot_03_history.jpg
-│       ├── screenshot_04_settings.jpg
-│       ├── screenshot_05_quicksave.jpg
-│       ├── screenshot_08_multiselect.jpg
-│       ├── screenshot_09_playlist.jpg
-│       └── screenshot_10_videoplayer.jpg
-├── src/                      # Web UI & Application Logic
-│   ├── index.html            # Main Application UI
-│   ├── app.js                # State Management & Localization
-│   ├── index.css             # Neobrutalist Design System Tokens
-│   ├── soft-ui.css           # Soft UI Modern Tokens
-│   ├── scrapers/             # Modular Media Analysis & Platform Scrapers
-│   ├── js/musicPlayer.js     # Native-Style Music Player Engine
-│   ├── share.html            # Native Quick Save Floating Panel
-│   └── share.js              # Quick Save Logic & Bridge
-├── android/                  # Native Android Platform (Capacitor)
-│   ├── app/src/main/java/nimiyo/litedownloader/
-│   │   ├── MainActivity.java         # Main App Container
-│   │   ├── ShareActivity.java        # Quick Save Native Bottom Sheet
-│   │   ├── MediaSaverPlugin.java     # MediaStore Storage & Native Downloader Plugin
-│   │   ├── MusicPlaybackService.java # Android Native Media Notification & Session
-│   │   ├── VideoPlayerActivity.java  # Hardware Accelerated Video Player
-│   │   └── ImageViewerActivity.java  # High-Res Image Viewer
-│   └── app/src/main/AndroidManifest.xml
-├── build.js                  # Scraper Engine Bundler & Asset Syncer
-├── version.json              # In-App Auto Update Manifest
-└── capacitor.config.json     # Capacitor Configuration
-```
-
----
-
-## 🚀 Building from Source
-
-### Prerequisites
-- **Node.js**: v18 or higher
-- **JDK**: Java 17, 21, or 25
-- **Android SDK**: Android API 34+
-
-### Step-by-Step Build
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/nimidz/Nimiyo-Downloader.git
-   cd Nimiyo-Downloader
-   ```
-
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-3. **Bundle web assets & sync Capacitor**:
-   ```bash
-   npm run build
-   npx cap copy android
-   ```
-
-4. **Compile Release APK**:
-   ```bash
-   cd android
-   .\gradlew.bat assembleRelease
-   ```
-   *The compiled APK will be located at `android/app/build/outputs/apk/release/app-release.apk`.*
+</div>
 
 ---
 
 ## 🌐 Connect with Developer
 
-- 📸 **Instagram**: [@nimidzy](https://instagram.com/nimidzy)
-- 🎵 **TikTok**: [@nimidz](https://tiktok.com/@nimidz)
-- 🎬 **YouTube**: [@nimidz](https://youtube.com/@nimidz)
-- 🐙 **GitHub**: [@nimidz](https://github.com/nimidz)
-- ☕ **Support / Donasi**: [Trakteer.id/nimidz](https://trakteer.id/nimidz)
+📸 [Instagram](https://instagram.com/nimidzy) • 🎵 [TikTok](https://tiktok.com/@nimidz) • 🎬 [YouTube](https://youtube.com/@nimidz) • 🐙 [GitHub](https://github.com/nimidz) • ☕ [Trakteer](https://trakteer.id/nimidz)
 
 ---
 
-## 🤝 Acknowledgements & Credits
+## 📜 Disclaimer & Acknowledgements
 
-- Built with ❤️ by [nimidz](https://github.com/nimidz)
-- Powered by `scrapr` engine by [@coflyn](https://github.com/coflyn)
-- Powered by the Open-Source Community
-- Built with [Capacitor](https://capacitorjs.com/)
+<div id="-legal-disclaimer--app-rules">
+
+> [!WARNING]
+> Intended strictly for **personal, offline archiving, and educational use**. Users are responsible for respecting platform Terms of Service and copyright laws. Built-in `NimiyoContentGuard` blocks adult (18+), gore, hate speech, and illegal content.
+
+</div>
+
+<div id="-open-source--acknowledgements">
+
+- **Developer:** [**nimidz**](https://github.com/nimidz) • **Scraper Engine:** `scrapr` by [**@coflyn**](https://github.com/coflyn)
+- **Engines & Stack:** `yt-dlp`, `youtubedl-android`, `FFmpeg`, `aria2c`, Kotlin, Jetpack Compose, AndroidX Media3, Coil, OkHttp, Jsoup
+- **License:** GPL-3.0 • © 2026 **NIMIYO** (`nimidz`)
+
+</div>
 
 ---
 
 <div align="center">
-  <sub>Made with passion for media freedom. © 2026 NIMIYO.</sub>
+  <sub>Licensed under GPL-3.0 • Made with passion for media freedom. © 2026 NIMIYO.</sub>
 </div>
+
